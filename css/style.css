@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero {
+    background-color: white;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.about {
+    background-color: white;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.projects {
+    background-color: white;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.projects ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
